@@ -1,4 +1,5 @@
 ---
+preview_image: "/images/research/cowtalk-preview.png"
 title: "Refining 3D Medical Segmentation with Verbal Instruction"
 collection: publications
 dataseturl: "https://zenodo.org/records/20113566"

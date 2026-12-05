@@ -1,4 +1,5 @@
 ---
+preview_image: "/images/research/impulse-preview.png"
 title: "Template-guided reconstruction of pulmonary segments with neural implicit functions"
 collection: publications
 codeurl: "https://github.com/HINTLab/ImPulSe"

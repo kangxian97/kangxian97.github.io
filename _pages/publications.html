@@ -4,7 +4,7 @@ title: "Publications"
 permalink: /publications/
 description: "Research publications by Kangxian Xie in medical AI, 3D anatomical modeling, and language-guided segmentation refinement."
 ---
-<header class="page-heading"><p class="eyebrow">RESEARCH / PUBLICATIONS</p><h1>Ideas into research.</h1><p>Medical image analysis, 3D anatomy, and language-guided interaction.</p><a class="text-link" href="{{ site.author.googlescholar }}">View Google Scholar <span aria-hidden="true">↗</span></a></header>
+<header class="page-heading"><h1>Publications</h1><p>Medical image analysis, 3D anatomy, and language-guided interaction.</p><a class="text-link" href="{{ site.author.googlescholar }}">View Google Scholar <span aria-hidden="true">↗</span></a></header>
 <div class="publication-list">
   {% assign papers = site.publications | sort: 'date' | reverse %}
   {% for paper in papers %}{% include publication-entry.html paper=paper heading_tag='h2' %}{% endfor %}

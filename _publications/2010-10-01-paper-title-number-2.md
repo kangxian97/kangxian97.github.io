@@ -1,4 +1,5 @@
 ---
+preview_image: "/images/research/point-graph-preview.png"
 title: "Efficient Anatomical Labeling of Pulmonary Tree Structures via Implicit Point-Graph Networks"
 collection: publications
 authors: "Kangxian Xie, Jiancheng Yang, Donglai Wei, Ziqiao Weng, Pascal Fua"
