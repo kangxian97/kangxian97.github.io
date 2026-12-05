@@ -2,7 +2,7 @@
 {% assign heading_tag = include.heading_tag | default: 'h3' %}
 <article class="publication-entry" id="{{ paper.slug }}">
   <div class="publication-preview">
-    {% if paper.project_name == 'CoWTalk' %}<a href="{{ paper.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/research/cowtalk-workflow.png' | relative_url }}" alt="" width="1080" height="360" loading="lazy"></a>{% else %}<span class="publication-year">{{ paper.date | date: '%Y' }}</span>{% endif %}
+    {% if paper.preview_image %}<a href="{{ paper.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ paper.preview_image | relative_url }}" alt="" loading="lazy"></a>{% else %}<span class="publication-year">{{ paper.date | date: '%Y' }}</span>{% endif %}
   </div>
   <div class="publication-body">
     <div class="publication-venue">{{ paper.venue_short | default: paper.venue }}{% if paper.project_name %}<span class="project-label">{{ paper.project_name }}</span>{% endif %}</div>

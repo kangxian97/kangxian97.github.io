@@ -1,4 +1,5 @@
 ---
+preview_image: "/images/research/s3-tta-preview.png"
 title: "S3-TTA: Scale-Style Selection for Test-Time Augmentation in Biomedical Image Segmentation"
 collection: publications
 authors: "Kangxian Xie, Siyu Huang, Sebastian Cajas Ordonez, Hanspeter Pfister, Donglai Wei"

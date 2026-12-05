@@ -39,7 +39,7 @@ redirect_from:
   <section class="publications-section" aria-labelledby="publications-title">
     <h2 id="publications-title"><a href="{{ '/publications/' | relative_url }}">Selected publications</a></h2>
     {% assign papers = site.publications | sort: 'date' | reverse %}
-    {% for paper in papers limit: 3 %}{% include publication-entry.html paper=paper %}{% endfor %}
+    {% for paper in papers limit: 4 %}{% include publication-entry.html paper=paper %}{% endfor %}
     <a class="all-publications" href="{{ '/publications/' | relative_url }}">All publications →</a>
   </section>
 </article>
